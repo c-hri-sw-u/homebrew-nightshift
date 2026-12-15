@@ -1,6 +1,6 @@
 cask "nightshift" do
-  version "0.2.2"
-  sha256 "222a8d338746278c8978d526010ed7dfceed28d57d722b1d3e8eb078f7da5733"
+  version "0.2.3"
+  sha256 "98b617f85852ca70c52bf87030bfed235f03bcb906d7f06b2ae773aeb4167e53"
 
   url "https://github.com/c-hri-sw-u/Nightshift/releases/download/v#{version}/Nightshift-#{version}.dmg"
   name "Nightshift"
@@ -12,6 +12,7 @@ cask "nightshift" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: ">= :sonoma"
 
   app "Nightshift.app"
