@@ -1,6 +1,6 @@
 cask "nightshift" do
-  version "0.2.4"
-  sha256 "17e0a38388c1cd6be83418637c781d5502de044ae4cdef3a1329ed0d4b8f22eb"
+  version "0.2.5"
+  sha256 "29665cf807d3cbfc7c719f6e6154bd6e85801e1da3edda921a45515efb20e3c1"
 
   url "https://github.com/c-hri-sw-u/Nightshift/releases/download/v#{version}/Nightshift-#{version}.dmg"
   name "Nightshift"
